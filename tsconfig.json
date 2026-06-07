@@ -2,14 +2,17 @@
   "compilerOptions": {
     "target": "ES2020",
     "module": "NodeNext",
-    "lib": ["ES2020"],
     "moduleResolution": "NodeNext",
+
+    "lib": ["ES2020"],
 
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
+
     "strict": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
+
     "resolveJsonModule": true,
 
     "declaration": true,
@@ -17,14 +20,7 @@
     "sourceMap": true,
 
     "outDir": "./dist",
-    "rootDir": "./src",
-
-    "baseUrl": ".",
-    "paths": {
-      "@/*": ["src/*"]
-    },
-
-    "ignoreDeprecations": "6.0"
+    "rootDir": "./src"
   },
   "include": ["src"],
   "exclude": ["node_modules", "dist"]
