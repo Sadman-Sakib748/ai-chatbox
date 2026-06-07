@@ -1,7 +1,7 @@
 import { Router, Request, Response } from 'express';
 import { v4 as uuidv4 } from 'uuid';
 import { prepare, getOne, getAll } from '../utils/database.js';
-import { authMiddleware } from '@/middleware/auth.js';
+import { authMiddleware } from '../middleware/auth.js';
 
 
 export const chatRoutes = Router();
