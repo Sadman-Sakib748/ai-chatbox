@@ -25,7 +25,7 @@ chatRoutes.post('/create', authMiddleware, (req: Request, res: Response) => {
   });
 });
 
-// List user chats
+
 chatRoutes.get('/list', authMiddleware, (req: Request, res: Response) => {
   const chats = getAll(
     `SELECT id, title, created_at, updated_at FROM chats 
@@ -37,7 +37,7 @@ chatRoutes.get('/list', authMiddleware, (req: Request, res: Response) => {
   res.json({ chats });
 });
 
-// Get chat details
+
 chatRoutes.get('/:id', authMiddleware, (req: Request, res: Response) => {
   const { id } = req.params;
 
@@ -56,7 +56,7 @@ chatRoutes.get('/:id', authMiddleware, (req: Request, res: Response) => {
   res.json({ chat, messages });
 });
 
-// Send message
+
 chatRoutes.post('/:id/message', authMiddleware, (req: Request, res: Response) => {
   const { id } = req.params;
   const { content } = req.body;
